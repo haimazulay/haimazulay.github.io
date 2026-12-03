@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haim Azulay · DevOps &amp; Automation Engineer</title>
+<meta name="description" content="Haim Azulay, DevOps and Automation Engineer in Yavne, Israel. 11 years in tech: 8 at eToro, 3 at Payoneer, Sela Cloud &amp; DevOps program, now building and running production automation and AI systems. CV, projects and contact.">
+<meta name="author" content="Haim Azulay">
+<link rel="canonical" href="https://azulay.uk/cv/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://azulay.uk/cv/">
+<meta property="og:title" content="Haim Azulay · DevOps &amp; Automation Engineer">
+<meta property="og:description" content="11 years in tech (eToro, Payoneer). CI/CD, Kubernetes, test automation and production AI systems. Open to DevOps and Automation roles in Israel.">
+<meta property="og:image" content="https://azulay.uk/cv/haim.jpg">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="480">
+<meta property="og:image:alt" content="Portrait of Haim Azulay">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #0b4d40;
+    --green-dark: #083a30;
+    --green-soft: #e8f1ee;
+    --green-line: #b9d3cb;
+    --mint: #c9ddd7;
+    --text: #1d1d1f;
+    --muted: #55595c;
+    --line: #e2e4e3;
+    --bg: #ffffff;
+    --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+    --sans: "Inter", Arial, "Helvetica Neue", Helvetica, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+  }
+  a { color: var(--green); }
+  a:hover { color: var(--green-dark); }
+  :focus-visible { outline: 3px solid #f2b84b; outline-offset: 2px; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 10; }
+
+  /* Hero */
+  .hero { background: var(--green); color: #ffffff; padding: 44px 0 40px; }
+  .hero .wrap { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; }
+  .photo {
+    width: 148px; height: 148px; border-radius: 50%;
+    object-fit: cover; border: 4px solid #ffffff;
+    box-shadow: 0 6px 24px rgba(0,0,0,.25);
+    background: var(--green-dark);
+  }
+  .hero h1 { font-family: var(--serif); font-size: 2.3rem; line-height: 1.15; margin: 0; letter-spacing: .2px; }
+  .role { margin: 6px 0 0; font-size: .82rem; font-weight: 600; letter-spacing: 2.4px; text-transform: uppercase; color: var(--mint); }
+  .meta { margin: 10px 0 0; font-size: .95rem; color: #e4efeb; }
+  .meta span { display: block; }
+  .meta .sep { display: none; font-style: normal; }
+  .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 6px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    min-height: 44px; padding: 10px 16px; border-radius: 8px;
+    font-weight: 600; font-size: .92rem; text-decoration: none;
+    border: 1.5px solid rgba(255,255,255,.75); color: #ffffff;
+    transition: background .15s ease, color .15s ease;
+  }
+  .btn:hover { background: rgba(255,255,255,.12); color: #ffffff; }
+  .btn.primary { background: #ffffff; color: var(--green); border-color: #ffffff; }
+  .btn.primary:hover { background: var(--green-soft); color: var(--green-dark); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+  /* Sections */
+  main { padding: 8px 0 24px; }
+  section { padding: 34px 0 6px; }
+  h2 {
+    font-family: var(--serif); font-size: 1.65rem; line-height: 1.2;
+    margin: 0 0 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  }
+  .about p { margin: 0 0 12px; font-size: 1.05rem; }
+  .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .facts li { background: var(--green-soft); border-radius: 10px; padding: 12px 14px; }
+  .facts b { display: block; font-family: var(--serif); font-size: 1.6rem; color: var(--green); line-height: 1.1; }
+  .facts span { font-size: .86rem; color: var(--muted); }
+
+  /* Timeline */
+  .timeline { list-style: none; margin: 0; padding: 0 0 0 22px; border-left: 2px solid var(--green-line); }
+  .timeline > li { position: relative; padding: 0 0 26px 6px; }
+  .timeline > li:last-child { padding-bottom: 4px; }
+  .timeline > li::before {
+    content: ""; position: absolute; left: -31px; top: 6px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: #ffffff; border: 3px solid var(--green);
+  }
+  .timeline > li.edu::before { background: var(--green); }
+  .when { font-size: .8rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+  .timeline h3 { margin: 2px 0 0; font-size: 1.08rem; line-height: 1.35; }
+  .org { color: var(--green); font-weight: 600; }
+  .tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 99px; background: var(--green-soft); color: var(--green); font-size: .72rem; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; vertical-align: 2px; }
+  .timeline ul { margin: 8px 0 0; padding-left: 18px; }
+  .timeline ul li { margin: 0 0 5px; color: #2c2f31; }
+  .timeline ul li::marker { color: var(--green); }
+
+  /* Projects */
+  .projects { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0; padding: 0; list-style: none; }
+  .projects li { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; transition: border-color .15s ease, box-shadow .15s ease; }
+  .projects li:hover { border-color: var(--green-line); box-shadow: 0 3px 14px rgba(11,77,64,.08); }
+  .projects a { font-weight: 700; text-decoration: none; word-break: break-word; }
+  .projects a:hover { text-decoration: underline; }
+  .projects p { margin: 4px 0 0; font-size: .94rem; color: #34383a; }
+  .more { margin: 14px 0 0; font-size: .95rem; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .skills h3 { margin: 0 0 8px; font-size: .95rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .chips li { padding: 4px 10px; border-radius: 6px; background: var(--green-soft); color: var(--green-dark); font-size: .86rem; font-weight: 500; }
+
+  /* Contact + footer */
+  .contact p { margin: 0 0 10px; }
+  .contact .actions { justify-content: flex-start; }
+  .contact .btn { color: var(--green); border-color: var(--green); }
+  .contact .btn:hover { background: var(--green-soft); color: var(--green-dark); }
+  .contact .btn.primary { background: var(--green); color: #ffffff; }
+  .contact .btn.primary:hover { background: var(--green-dark); color: #ffffff; }
+  footer { margin-top: 30px; padding: 22px 0 30px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--muted); }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+  footer a { color: var(--muted); }
+
+  @media (min-width: 720px) {
+    .hero { padding: 56px 0 50px; }
+    .hero .wrap { flex-direction: row; text-align: left; align-items: center; gap: 34px; }
+    .photo { width: 176px; height: 176px; }
+    .hero h1 { font-size: 2.9rem; }
+    .actions { justify-content: flex-start; }
+    .meta span { display: inline; white-space: nowrap; }
+    .meta .sep { display: inline; }
+    .facts { grid-template-columns: repeat(4, 1fr); }
+    .projects { grid-template-columns: 1fr 1fr; }
+    .skills { grid-template-columns: 1fr 1fr; gap: 20px 32px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+  @media print {
+    @page { margin: 14mm; }
+    body { font-size: 10.5pt; color: #000; }
+    .hero { background: none; color: #000; padding: 0 0 8px; border-bottom: 2px solid var(--green); }
+    .hero .wrap { flex-direction: row; text-align: left; gap: 18px; }
+    .photo { width: 90px; height: 90px; box-shadow: none; border: 2px solid var(--green); }
+    .hero h1 { font-size: 22pt; }
+    .role { color: var(--green); }
+    .meta { color: #000; }
+    .meta span, .meta .sep { display: inline; }
+    .actions, .contact .actions, .skip { display: none; }
+    section { padding-top: 14px; break-inside: auto; }
+    .timeline > li, .projects li { break-inside: avoid; }
+    .projects { grid-template-columns: 1fr 1fr; }
+    .skills { grid-template-columns: 1fr 1fr; }
+    .projects a::after { content: " (" attr(href) ")"; font-weight: 400; font-size: 8.5pt; color: #444; word-break: break-all; }
+    footer { display: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="photo" src="haim.jpg" width="176" height="176" alt="Portrait of Haim Azulay">
+    <div>
+      <h1>Haim Azulay</h1>
+      <p class="role">DevOps &amp; Automation Engineer</p>
+      <p class="meta"><span>Yavne, Israel</span><i class="sep"> · </i><span>Open to DevOps and Automation roles</span><i class="sep"> · </i><span>Available within 30 days</span></p>
+      <div class="actions" style="margin-top:18px">
+        <a class="btn primary" href="Haim_Azulay_DevOps_CV.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Download CV (DevOps)
+        </a>
+        <a class="btn primary" href="Haim_Azulay_Automation_CV.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Download CV (Automation)
+        </a>
+        <a class="btn" href="https://www.linkedin.com/in/haim-azulay/" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.13c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4V9.5Z"/></svg>
+          LinkedIn
+        </a>
+        <a class="btn" href="https://github.com/haimazulay" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <a class="btn" href="mailto:haimazulai@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Email
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h">About</h2>
+      <p>I have 11 years in tech. I spent 8 of them at eToro, progressing from QA Engineer to QA Team Lead to Automation Engineer, and then 3 years at Payoneer, building test automation frameworks and wiring them into CI/CD pipelines.</p>
+      <p>To move into DevOps I invested a full year in the Sela Cloud &amp; DevOps Engineering program (Kubernetes, ArgoCD, Ansible, Prometheus, Grafana). Today I build and run production automation and AI systems that clients rely on every day, and I maintain them myself.</p>
+      <ul class="facts">
+        <li><b>11</b><span>years in tech</span></li>
+        <li><b>8</b><span>years at eToro</span></li>
+        <li><b>3</b><span>years at Payoneer</span></li>
+        <li><b>10</b><span>people led as QA Team Lead</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="exp-h">
+    <div class="wrap">
+      <h2 id="exp-h">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">2026 – present</div>
+          <h3>Freelance DevOps &amp; Automation Engineer, <span class="org">Haim Automation</span></h3>
+          <ul>
+            <li>Built and operate an operations platform for an SMB client: MCP servers for order management and price quotes, IMAP email-to-order ingestion and an operations dashboard. Outbound email is sent only after human approval.</li>
+            <li>Delivered through an agent-based development pipeline: spec, development, QA (including security and secret checks), and release with post-deploy verification.</li>
+            <li>Built the "Haiku" ecommerce order orchestration system with AI agents (Gemini, Claude), Azure, Monday.com, Gmail and Google Drive.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="when">2022 – 2025</div>
+          <h3>Automation Engineer, <span class="org">Payoneer</span></h3>
+          <ul>
+            <li>Built and maintained API (C#/.NET, REST) and UI (Selenium) automation frameworks.</li>
+            <li>Integrated them into Azure DevOps CI/CD pipelines as quality gates, and managed and improved the pipelines themselves.</li>
+            <li>Validated data flows across microservices (SQL, MongoDB, Redis, RabbitMQ) and investigated issues with Dynatrace, Coralogix and Elasticsearch.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="when">2017 – 2022</div>
+          <h3>Automation Engineer, <span class="org">eToro</span></h3>
+          <ul>
+            <li>Built Jenkins CI/CD pipelines from scratch and owned deployment workflows for critical trading features.</li>
+            <li>Built Web and REST API test automation frameworks from scratch in C# and Python.</li>
+            <li>Bridged R&amp;D, QA and DevOps on build and deployment, and led root-cause analysis in distributed, real-time systems.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="when">2015 – 2017</div>
+          <h3>QA Team Lead, <span class="org">eToro</span></h3>
+          <ul>
+            <li>Led a team of 10 (8 QA engineers, 2 automation developers).</li>
+            <li>Drove the transition from manual to automated testing, with quality gates before each production release, and redesigned the defect triage workflow.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="when">2014 – 2015</div>
+          <h3>QA Engineer, <span class="org">eToro</span></h3>
+          <ul>
+            <li>Frontend and backend testing of core trading platforms; investigated production anomalies through server logs and database queries.</li>
+          </ul>
+        </li>
+        <li class="edu">
+          <div class="when">2025 – 2026</div>
+          <h3>Cloud &amp; DevOps Engineering Program, <span class="org">Sela Technological College</span><span class="tag">Education</span></h3>
+          <ul>
+            <li>Full-year, hands-on track: Docker, Kubernetes, Jenkins, ArgoCD, Ansible, Prometheus and Grafana on Linux.</li>
+            <li>Final project: Jenkins CI and ArgoCD delivery to Kubernetes with Prometheus and Grafana monitoring, plus a Python DevOps agent (LLM and MCP) running in Kubernetes that turns Prometheus alerts into runbooks.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="proj-h">
+    <div class="wrap">
+      <h2 id="proj-h">Selected projects</h2>
+      <ul class="projects">
+        <li><a href="https://github.com/haimazulay/order_flow" rel="noopener">order_flow</a>
+          <p>Microservices (React, FastAPI gateway, 2 services) from code to Kubernetes: matrix CI with pytest, 4 images to GHCR, tag-driven Helm deploy on a self-hosted runner, rollout checks and smoke tests.</p></li>
+        <li><a href="https://github.com/haimazulay/github-k8s-cicd-templates" rel="noopener">github-k8s-cicd-templates</a>
+          <p>Reusable GitHub Actions workflows (L1 PR, L2 build and push, L3 deploy) and a standard Helm chart with a values JSON schema.</p></li>
+        <li><a href="https://github.com/haimazulay/github-k8s-cicd-onboarding" rel="noopener">github-k8s-cicd-onboarding</a>
+          <p>One-click onboarding: injects the shared pipeline and chart into any repo and opens a PR, idempotently.</p></li>
+        <li><a href="https://github.com/haimazulay/k8s-cicd-sample-service" rel="noopener">k8s-cicd-sample-service</a>
+          <p>A service onboarded to that platform: non-root multi-stage image, probes, JSON logging, deploy to an ephemeral kind cluster.</p></li>
+        <li><a href="https://github.com/haimazulay/terraform-azure-public-private-network" rel="noopener">terraform-azure-public-private-network</a>
+          <p>Azure VNet with public and private subnets, NSGs and a bastion-style SSH chain, in Terraform.</p></li>
+        <li><a href="https://github.com/haimazulay/my-k8s-lab" rel="noopener">my-k8s-lab</a>
+          <p>Kubernetes basics done properly: ConfigMap, Secret from kubectl, probes, resource limits, Service and Ingress.</p></li>
+        <li><a href="https://github.com/haimazulay/mcp_lab" rel="noopener">mcp_lab</a>
+          <p>Model Context Protocol servers, an HTTP bridge and an async agent client.</p></li>
+      </ul>
+      <p class="more">More on <a href="https://github.com/haimazulay" rel="noopener">github.com/haimazulay</a></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills-h">
+    <div class="wrap">
+      <h2 id="skills-h">Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>CI/CD &amp; Version Control</h3>
+          <ul class="chips"><li>Jenkins</li><li>Azure DevOps</li><li>GitHub Actions</li><li>ArgoCD</li><li>Ansible</li><li>Git</li></ul>
+        </div>
+        <div>
+          <h3>Cloud, Infra &amp; Containers</h3>
+          <ul class="chips"><li>Azure</li><li>Kubernetes</li><li>Docker</li><li>Linux</li></ul>
+        </div>
+        <div>
+          <h3>Programming &amp; Scripting</h3>
+          <ul class="chips"><li>Python</li><li>C# / .NET Core</li><li>Bash</li><li>PowerShell</li></ul>
+        </div>
+        <div>
+          <h3>Observability</h3>
+          <ul class="chips"><li>Prometheus</li><li>Grafana</li><li>Dynatrace</li><li>Coralogix</li><li>Elasticsearch</li></ul>
+        </div>
+        <div>
+          <h3>Databases &amp; Messaging</h3>
+          <ul class="chips"><li>SQL</li><li>MongoDB</li><li>Redis</li><li>RabbitMQ</li></ul>
+        </div>
+        <div>
+          <h3>Automation &amp; Testing</h3>
+          <ul class="chips"><li>Selenium</li><li>REST API automation</li><li>UI and API framework design</li></ul>
+        </div>
+        <div>
+          <h3>AI &amp; Agentic Automation</h3>
+          <ul class="chips"><li>LLM integration (Claude, Gemini)</li><li>MCP (Model Context Protocol)</li><li>AI agents</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Contact</h2>
+      <p>Based in Yavne and open to roles from Ashkelon to Herzliya, including Jerusalem. Available within 30 days.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:haimazulai@gmail.com">haimazulai@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/haim-azulay/" rel="noopener">LinkedIn</a>
+        <a class="btn" href="Haim_Azulay_DevOps_CV.pdf" download>CV (DevOps, PDF)</a>
+        <a class="btn" href="Haim_Azulay_Automation_CV.pdf" download>CV (Automation, PDF)</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Haim Azulay</span>
+    <a href="https://azulay.uk/">azulay.uk</a>
+  </div>
+</footer>
+</body>
+</html>
